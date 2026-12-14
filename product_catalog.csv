@@ -1,0 +1,13 @@
+Product_ID,Product_Name,Category,Unit_Cost,Supplier,Reorder_Level
+P01,USB-C Hub,Accessories,18.00,TechCore,15
+P02,Wireless Mouse,Peripherals,12.00,NovaGear,20
+P03,Mechanical Keyboard,Peripherals,48.00,NovaGear,10
+P04,Noise-Cancel Earbuds,Audio,42.00,ApexSupply,15
+P05,Laptop Stand,Workspace,20.00,TechCore,15
+P06,Webcam 1080p,Peripherals,30.00,NovaGear,10
+P07,Desk Lamp LED,Workspace,15.00,TechCore,20
+P08,Bluetooth Speaker,Audio,28.00,ApexSupply,12
+P09,Portable SSD 1TB,Accessories,65.00,TechCore,10
+P10,Monitor Arm,Workspace,40.00,ApexSupply,10
+P11,HDMI Cable 2m,Accessories,6.00,TechCore,25
+P12,Gaming Headset,Audio,35.00,NovaGear,12
